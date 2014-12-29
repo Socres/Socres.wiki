@@ -2,6 +2,6 @@
 
 This repository has several project containing a set of building blocks for building your typical business application.
 - FakingEasy
-  - [AutoFakeItEasyData](src/Socres.FakingEasy/README.md)
+  - [AutoFakeItEasyData](AutoFakeItEasyData)
   - InlineAutoFakeItEasyData
 - Web.Mvc
