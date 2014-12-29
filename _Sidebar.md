@@ -1,5 +1,5 @@
-- FakingEasy
+- [FakingEasy](FakingEasy)
   - [AutoFakeItEasyData](AutoFakeItEasyData)
   - [InlineAutoFakeItEasyData](InlineAutoFakeItEasyData)
-- Web.Mvc
+- [Web.Mvc](Web.Mvc)
   - [CultureBasedActionAttribute](CultureBasedActionAttribute)
