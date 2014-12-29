@@ -1,1 +1,5 @@
-Welcome to the Socres wiki!
+#Welcome to the Socres wiki!
+
+This repository has several project containing a set of building blocks for building your typical business application.
+- FakingEasy
+- Web.Mvc
