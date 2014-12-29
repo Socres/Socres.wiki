@@ -1,0 +1,4 @@
+- FakingEasy
+  - AutoFakeItEasyData
+  - InlineAutoFakeItEasyData
+- Web.Mvc
