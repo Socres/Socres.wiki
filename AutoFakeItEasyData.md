@@ -1,4 +1,3 @@
-###AutoFakeItEasyData
 When using this attribute on a test method, all parameters of the method will be instantiated automatically by FakeItEasy.
 In the example below, sampleService will be an instance of a class implementing ISampleService.
 Both value and returnValue will be random generated strings.
